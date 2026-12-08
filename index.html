@@ -4514,11 +4514,21 @@ select.f-control { appearance: none; -webkit-appearance: none; padding-right: va
 const EPOCH = {year:2000, month:0}; // marca "sempre existiu, desde o início"
 
 const METAS_HISTORY = {
-  '26-CABANA GUARULHOS':      [{ from:EPOCH, lideranca:3,  salao:11, cozinha:9  }],
-  '12-CABANA BRAZ LEME':      [{ from:EPOCH, lideranca:3,  salao:9,  cozinha:9  }],
-  '27-CABANA MOOCA':          [{ from:EPOCH, lideranca:3,  salao:6,  cozinha:6  }],
-  '32-CABANA TATUAPE':        [{ from:EPOCH, lideranca:3,  salao:9,  cozinha:9  }],
-  '30-CABANA MORUMBI TOWN':   [{ from:EPOCH, lideranca:3,  salao:7,  cozinha:7  }],
+  '26-CABANA GUARULHOS':      [{ from:EPOCH, lideranca:3,  salao:11, cozinha:9  },
+    { from:{year:2026,month:11}, lideranca:3, salao:9, cozinha:10 } // meta atualizada a partir de Dez/2026 (total 22)
+  ],
+  '12-CABANA BRAZ LEME':      [{ from:EPOCH, lideranca:3,  salao:9,  cozinha:9  },
+    { from:{year:2026,month:11}, lideranca:4, salao:9, cozinha:10 } // meta atualizada a partir de Dez/2026 (total 23)
+  ],
+  '27-CABANA MOOCA':          [{ from:EPOCH, lideranca:3,  salao:6,  cozinha:6  },
+    { from:{year:2026,month:11}, lideranca:3, salao:7, cozinha:7 } // meta atualizada a partir de Dez/2026 (total 17)
+  ],
+  '32-CABANA TATUAPE':        [{ from:EPOCH, lideranca:3,  salao:9,  cozinha:9  },
+    { from:{year:2026,month:11}, lideranca:4, salao:10, cozinha:12 } // meta atualizada a partir de Dez/2026 (total 26)
+  ],
+  '30-CABANA MORUMBI TOWN':   [{ from:EPOCH, lideranca:3,  salao:7,  cozinha:7  },
+    { from:{year:2026,month:11}, lideranca:3, salao:7, cozinha:8 } // meta atualizada a partir de Dez/2026 (total 18)
+  ],
   '08-CABANA OSCAR FREIRE':   [
     { from:EPOCH,              lideranca:4, salao:11, cozinha:12 },
     { from:{year:2026,month:7}, lideranca:4, salao:10, cozinha:17 }, // meta ajustada a partir de Ago/2026
@@ -4526,32 +4536,53 @@ const METAS_HISTORY = {
   ],
   '22-CABANA PINHEIROS':      [
     { from:EPOCH,              lideranca:4, salao:13, cozinha:14 },
-    { from:{year:2026,month:7}, lideranca:4, salao:10, cozinha:17 } // meta ajustada a partir de Ago/2026
+    { from:{year:2026,month:7}, lideranca:4, salao:10, cozinha:17 }, // meta ajustada a partir de Ago/2026
+    { from:{year:2026,month:11}, lideranca:4, salao:12, cozinha:15 } // meta atualizada a partir de Dez/2026 (total 31)
   ],
-  '02-CABANA LEOPOLDO':       [{ from:EPOCH, lideranca:4,  salao:12, cozinha:15 }],
+  '02-CABANA LEOPOLDO':       [{ from:EPOCH, lideranca:4,  salao:12, cozinha:15 },
+    { from:{year:2026,month:11}, lideranca:4, salao:13, cozinha:17 } // meta atualizada a partir de Dez/2026 (total 34)
+  ],
   '17-CABANA STO ANDRE':      [
     { from:EPOCH,              lideranca:3, salao:7, cozinha:8 },
     { from:{year:2026,month:7}, lideranca:0, salao:0, cozinha:0 } // zerada a partir de Ago/2026
   ],
-  '07-CABANA SHOP VL LOBOS':  [{ from:EPOCH, lideranca:3,  salao:7,  cozinha:7  }],
-  '15-CABANA SHOP ELDORADO':  [{ from:EPOCH, lideranca:3,  salao:7,  cozinha:8  }],
-  '11-CABANA ALPHAVILLE':     [{ from:EPOCH, lideranca:3,  salao:10, cozinha:11 }],
-  '14-CABANA NITEROI':        [{ from:EPOCH, lideranca:3,  salao:7,  cozinha:7  }],
-  '09-CABANA MOEMA':          [{ from:EPOCH, lideranca:4,  salao:12, cozinha:15 }],
+  '07-CABANA SHOP VL LOBOS':  [{ from:EPOCH, lideranca:3,  salao:7,  cozinha:7  },
+    { from:{year:2026,month:11}, lideranca:3, salao:8, cozinha:10 } // meta atualizada a partir de Dez/2026 (total 21)
+  ],
+  '15-CABANA SHOP ELDORADO':  [{ from:EPOCH, lideranca:3,  salao:7,  cozinha:8  },
+    { from:{year:2026,month:11}, lideranca:3, salao:8, cozinha:12 } // meta atualizada a partir de Dez/2026 (total 23)
+  ],
+  '11-CABANA ALPHAVILLE':     [{ from:EPOCH, lideranca:3,  salao:10, cozinha:11 },
+    { from:{year:2026,month:11}, lideranca:3, salao:10, cozinha:14 } // meta atualizada a partir de Dez/2026 (total 27)
+  ],
+  '14-CABANA NITEROI':        [{ from:EPOCH, lideranca:3,  salao:7,  cozinha:7  },
+    { from:{year:2026,month:11}, lideranca:3, salao:8, cozinha:8 } // meta atualizada a partir de Dez/2026 (total 19)
+  ],
+  '09-CABANA MOEMA':          [{ from:EPOCH, lideranca:4,  salao:12, cozinha:15 },
+    { from:{year:2026,month:11}, lideranca:4, salao:13, cozinha:17 } // meta atualizada a partir de Dez/2026 (total 34)
+  ],
   '24-CABANA RIB. PRETO':     [
     { from:EPOCH,              lideranca:3, salao:6, cozinha:7 },
     { from:{year:2026,month:5}, lideranca:0, salao:0, cozinha:0 } // zerada a partir de Jun/2026
   ],
-  '06-CABANA SHOP MORUMBI':   [{ from:EPOCH, lideranca:3,  salao:10, cozinha:12 }],
-  '05-CABANA BARRA SHOP':     [{ from:EPOCH, lideranca:3,  salao:12, cozinha:13 }],
-  '13-CABANA CAMPINAS':       [{ from:EPOCH, lideranca:3,  salao:8,  cozinha:8  }],
+  '06-CABANA SHOP MORUMBI':   [{ from:EPOCH, lideranca:3,  salao:10, cozinha:12 },
+    { from:{year:2026,month:11}, lideranca:3, salao:11, cozinha:12 } // meta atualizada a partir de Dez/2026 (total 26)
+  ],
+  '05-CABANA BARRA SHOP':     [{ from:EPOCH, lideranca:3,  salao:12, cozinha:13 },
+    { from:{year:2026,month:11}, lideranca:3, salao:12, cozinha:14 } // meta atualizada a partir de Dez/2026 (total 29)
+  ],
+  '13-CABANA CAMPINAS':       [{ from:EPOCH, lideranca:3,  salao:8,  cozinha:8  },
+    { from:{year:2026,month:11}, lideranca:3, salao:9, cozinha:9 } // meta atualizada a partir de Dez/2026 (total 21)
+  ],
   '19-CABANA CAMPO BELO':     [
     { from:{year:2026,month:6}, lideranca:3, salao:14, cozinha:12 }, // vigente Jul/2026
     { from:{year:2026,month:7}, lideranca:3, salao:8,  cozinha:12 }, // meta ajustada a partir de Ago/2026
-    { from:{year:2026,month:9}, lideranca:3, salao:10, cozinha:14 }  // meta 27, a partir de Out/2026
+    { from:{year:2026,month:9}, lideranca:3, salao:10, cozinha:14 },  // meta 27, a partir de Out/2026
+    { from:{year:2026,month:11}, lideranca:3, salao:11, cozinha:13 } // meta atualizada a partir de Dez/2026 (total 27)
   ],
   '23-CABANA BOTAFOGO':       [
-    { from:{year:2026,month:7}, lideranca:3, salao:10, cozinha:10 } // meta vigente a partir de Ago/2026
+    { from:{year:2026,month:7}, lideranca:3, salao:10, cozinha:10 }, // meta vigente a partir de Ago/2026
+    { from:{year:2026,month:11}, lideranca:3, salao:14, cozinha:12 } // meta atualizada a partir de Dez/2026 (total 29)
   ],
   '16-PARKSHOPPING DE SÃO CAETANO': [
     { from:{year:2026,month:11}, lideranca:3, salao:7, cozinha:8 } // nova loja, meta 18, a partir de Dez/2026
@@ -4795,6 +4826,13 @@ function matchStoreKey(lojaRaw){
   for(const key of STORE_KEYS){
     const nk = normalize(key);
     if(stripCabana(nk) === nCore) return key;
+  }
+  // Tolera acento, "PARK SHOPPING" x "PARKSHOPPING" e "DE" (ex: "PARK SHOPPING SAO CAETANO" vs "PARKSHOPPING DE SÃO CAETANO")
+  const fold = s => stripCode(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+    .replace(/PARK\s+SHOPPING/g,'PARKSHOPPING').replace(/\s+DE\s+/g,' ').replace(/^CABANA\s+/,'').replace(/\s+/g,' ').trim();
+  const nFold = fold(n);
+  for(const key of STORE_KEYS){
+    if(fold(normalize(key)) === nFold) return key;
   }
   for(const key of STORE_KEYS){
     const nk = normalize(key);
