@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoEm": "2026-11-25",
+  "geradoEm": "2026-12-08",
   "fonte": "Painel de headcount (METAS_HISTORY e COZINHA_CENTRAL_SUBUNITS do index.html)",
   "como_ler": "Para uma competência AAAA-MM, vale a versão com maior \"vigenteDesde\" menor ou igual a ela. vigenteDesde null = desde sempre. Se nenhuma versão vale, a loja ainda não tinha meta. total = soma das áreas.",
   "orcado": {
@@ -20,6 +20,13 @@
           "salao": 11,
           "cozinha": 9,
           "total": 23
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 3,
+          "salao": 9,
+          "cozinha": 10,
+          "total": 22
         }
       ]
     },
@@ -34,6 +41,13 @@
           "salao": 9,
           "cozinha": 9,
           "total": 21
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 4,
+          "salao": 9,
+          "cozinha": 10,
+          "total": 23
         }
       ]
     },
@@ -48,6 +62,13 @@
           "salao": 6,
           "cozinha": 6,
           "total": 15
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 3,
+          "salao": 7,
+          "cozinha": 7,
+          "total": 17
         }
       ]
     },
@@ -62,6 +83,13 @@
           "salao": 9,
           "cozinha": 9,
           "total": 21
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 4,
+          "salao": 10,
+          "cozinha": 12,
+          "total": 26
         }
       ]
     },
@@ -76,6 +104,13 @@
           "salao": 7,
           "cozinha": 7,
           "total": 17
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 3,
+          "salao": 7,
+          "cozinha": 8,
+          "total": 18
         }
       ]
     },
@@ -125,6 +160,13 @@
           "salao": 10,
           "cozinha": 17,
           "total": 31
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 4,
+          "salao": 12,
+          "cozinha": 15,
+          "total": 31
         }
       ]
     },
@@ -139,6 +181,13 @@
           "salao": 12,
           "cozinha": 15,
           "total": 31
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 4,
+          "salao": 13,
+          "cozinha": 17,
+          "total": 34
         }
       ]
     },
@@ -174,6 +223,13 @@
           "salao": 7,
           "cozinha": 7,
           "total": 17
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 3,
+          "salao": 8,
+          "cozinha": 10,
+          "total": 21
         }
       ]
     },
@@ -188,6 +244,13 @@
           "salao": 7,
           "cozinha": 8,
           "total": 18
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 3,
+          "salao": 8,
+          "cozinha": 12,
+          "total": 23
         }
       ]
     },
@@ -202,6 +265,13 @@
           "salao": 10,
           "cozinha": 11,
           "total": 24
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 3,
+          "salao": 10,
+          "cozinha": 14,
+          "total": 27
         }
       ]
     },
@@ -216,6 +286,13 @@
           "salao": 7,
           "cozinha": 7,
           "total": 17
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 3,
+          "salao": 8,
+          "cozinha": 8,
+          "total": 19
         }
       ]
     },
@@ -230,6 +307,13 @@
           "salao": 12,
           "cozinha": 15,
           "total": 31
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 4,
+          "salao": 13,
+          "cozinha": 17,
+          "total": 34
         }
       ]
     },
@@ -265,6 +349,13 @@
           "salao": 10,
           "cozinha": 12,
           "total": 25
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 3,
+          "salao": 11,
+          "cozinha": 12,
+          "total": 26
         }
       ]
     },
@@ -279,6 +370,13 @@
           "salao": 12,
           "cozinha": 13,
           "total": 28
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 3,
+          "salao": 12,
+          "cozinha": 14,
+          "total": 29
         }
       ]
     },
@@ -293,6 +391,13 @@
           "salao": 8,
           "cozinha": 8,
           "total": 19
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 3,
+          "salao": 9,
+          "cozinha": 9,
+          "total": 21
         }
       ]
     },
@@ -321,6 +426,13 @@
           "salao": 10,
           "cozinha": 14,
           "total": 27
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 3,
+          "salao": 11,
+          "cozinha": 13,
+          "total": 27
         }
       ]
     },
@@ -335,6 +447,13 @@
           "salao": 10,
           "cozinha": 10,
           "total": 23
+        },
+        {
+          "vigenteDesde": "2026-12",
+          "lideranca": 3,
+          "salao": 14,
+          "cozinha": 12,
+          "total": 29
         }
       ]
     },
